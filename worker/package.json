@@ -1,0 +1,1 @@
+{"description":"Cloudflare Worker for aestheticdeskfinds.com — /go/<slug> affiliate redirects. Deploy with: npx wrangler deploy","name":"aestheticdeskfinds-redirects","private":true,"type":"module","version":"0.1.0"}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pin</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1000px; height: 1500px; overflow: hidden; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #faf9f6;
+    color: #333;
+    position: relative;
+  }
+  .bg-photo { position: absolute; inset: 0; width: 1000px; height: 1500px; object-fit: cover; }
+  .bg-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(250,249,246,0.92) 0%, rgba(250,249,246,0.55) 45%, rgba(250,249,246,0.94) 100%); }
+  .bg-deco { position: absolute; inset: 0; background:
+    radial-gradient(circle at 85% 12%, #e9dcc8 0, #e9dcc8 180px, transparent 181px),
+    radial-gradient(circle at 8% 88%, #e3d5bd 0, #e3d5bd 150px, transparent 151px),
+    linear-gradient(180deg, #faf9f6 0%, #f3ece1 100%); }
+  .mat { position: absolute; left: 90px; right: 90px; top: 880px; height: 210px;
+    background: #c4a484; border-radius: 18px; box-shadow: 0 18px 40px rgba(0,0,0,0.18); }
+  .mat::after { content: ""; position: absolute; left: 40px; right: 40px; top: 26px; height: 6px;
+    background: rgba(255,255,255,0.45); border-radius: 3px; }
+  .content { position: relative; padding: 90px 80px 0 80px; height: 1500px; }
+  .eyebrow { font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 26px; letter-spacing: 6px;
+    text-transform: uppercase; color: #a88a6d; font-weight: 700; }
+  .rule { width: 90px; height: 5px; background: #c4a484; margin: 28px 0 44px 0; }
+  h1 { font-size: 76px; line-height: 1.12; font-weight: 400; color: #2b2620; }
+  .support { font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 34px; line-height: 1.45;
+    color: #666; margin-top: 36px; max-width: 780px; }
+  .chip { display: inline-block; font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 26px;
+    letter-spacing: 1px; color: #7a5c3e; border: 2px solid #c4a484; border-radius: 999px;
+    padding: 12px 26px; margin-top: 44px; background: rgba(255,255,255,0.7); }
+  .footer { position: absolute; left: 80px; right: 80px; bottom: 64px;
+    font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 28px; letter-spacing: 2px;
+    text-transform: uppercase; color: #888; display: flex; justify-content: space-between; }
+  .footer strong { color: #333; }
+</style>
+</head>
+<body>
+  __BG__
+  <div class="mat"></div>
+  <div class="content">
+    <div class="eyebrow">Aesthetic Desk Finds</div>
+    <div class="rule"></div>
+    <h1>__TITLE__</h1>
+    <p class="support">__SUPPORT__</p>
+    <span class="chip">__KEYWORD__</span>
+    <div class="footer"><span><strong>Aesthetic Desk Finds</strong></span><span>__TYPE__</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Cloudflare Worker for aestheticdeskfinds.com — /go/<slug> affiliate redirects.
+# Deploy from the worker/ folder:  npx wrangler deploy
+# This requires `wrangler login` (or CLOUDFLARE_API_TOKEN) on the machine
+# that deploys — no credentials are stored in this repo.
+name = "aestheticdeskfinds-redirects"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Route the Worker in front of /go/* on the live domain.
+# Uncomment after the Pages site is live and the custom domain is attached,
+# then deploy again. (The pattern must match the Pages custom domain.)
+# routes = [
+#   { pattern = "aestheticdeskfinds.com/go/*", zone_name = "aestheticdeskfinds.com" },
+# ]
